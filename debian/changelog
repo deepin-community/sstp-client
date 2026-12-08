@@ -1,3 +1,12 @@
+sstp-client (1.0.20-1deepin2) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-138700 (high) - Fix a stack buffer overflow when
+    parsing the HTTP response headers (CVE-2026-138700)   Upstream:
+    https://gitlab.com/sstp-project/sstp-client/-
+    /commit/289866a427b462f37af4c6c4842721c98c49a5f5
+
+ -- deepin-ci-robot <packages@deepin.org>  Tue, 08 Dec 2026 09:33:44 +0800
+
 sstp-client (1.0.20-1deepin1) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
